@@ -1,0 +1,10 @@
+.git
+.venv
+.env
+.env.*
+work
+**/__pycache__
+**/*.pyc
+**/*.log
+**/*.tar.gz
+backups
